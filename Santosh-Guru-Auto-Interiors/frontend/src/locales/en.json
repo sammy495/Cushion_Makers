@@ -1,0 +1,45 @@
+{
+  "brand": "Santosh and Guru Auto Interiors",
+  "tagline": "Drive in Comfort, Travel in Style.",
+  "nav": {
+    "home": "Home",
+    "vehicles": "Our Vehicles",
+    "services": "Services",
+    "catalog": "Product Catalog",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "hero": {
+    "heading": "Transform Your Vehicle with Comfort, Style & Quality.",
+    "subheading": "Premium vehicle interior customization, upholstery, fabrication and accessories in Sawantwadi, Sindhudurg.",
+    "exploreVehicles": "Explore Vehicles",
+    "exploreServices": "Explore Services",
+    "getQuote": "Get a Quote"
+  },
+  "highlights": {
+    "upholstery": "Custom Upholstery",
+    "fabrication": "Metal Fabrication",
+    "electrical": "Electrical Accessories",
+    "interior": "Vehicle Interior Design"
+  },
+  "vehicles": {
+    "title": "Our Vehicles",
+    "subtitle": "These are the vehicles we customise most often. We work on vehicles you already own.",
+    "all": "All",
+    "explore": "Explore Customization",
+    "viewAccessories": "View Available Accessories",
+    "photoSoon": "Photo coming soon",
+    "empty": "No vehicles in this category yet.",
+    "seeAll": "See all vehicles"
+  },
+  "status": {
+    "loading": "Loading…",
+    "error": "Could not load data",
+    "retry": "Try again"
+  },
+  "footer": {
+    "location": "Sawantwadi, Sindhudurg, Maharashtra, India",
+    "quickLinks": "Quick links",
+    "copyright": "All rights reserved."
+  }
+}
